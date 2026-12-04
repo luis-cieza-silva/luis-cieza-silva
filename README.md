@@ -93,18 +93,6 @@ I treat AI as a tool I apply in my projects every day. The coding tools I've use
 
 ---
 
-### Contribution Activity
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=luis-cieza-silva&theme=tokyo-night&area=true&hide_border=true&custom_title=Contribution%20Activity&line=2EA043&point=ffffff" alt="Activity graph"/>
-</p>
-
-<p align="center">
-  <img src="https://ghchart.rshah.org/2EA043/luis-cieza-silva" alt="Contribution heatmap" width="90%"/>
-</p>
-
----
-
 <p align="center">
   <i>From data to AI in production.</i>
 </p>
